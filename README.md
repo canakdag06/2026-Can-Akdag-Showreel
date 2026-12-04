@@ -1,6 +1,6 @@
 # 2026-Can-Akdag-Showreel
 
-A 1–2 minute gameplay showreel highlighting modular C# architecture, gameplay systems, custom editor tooling, and independent game builds developed in Unity.
+A gameplay showreel highlighting modular C# architecture, gameplay systems, custom editor tooling, and independent game builds developed in Unity.
 
 > **Showreel Video:** -> https://www.youtube.com/watch?v=pZVNaSAmsYE
 
